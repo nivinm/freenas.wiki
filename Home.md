@@ -1,4 +1,4 @@
-**Rsync Files Remotely**
+## Rsync Files Remotely
 This script rsyncs remote locations for Freenas. 
 Its pretty self explanatory, tries to sync up 3 times and sleeps 10 seconds between each retry. 
 
