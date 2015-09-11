@@ -8,3 +8,6 @@ Fail: I cat the log file into the email body to tell me why the job failed.
 
 Mysql:  
 I use jexec because mysql is installed on a separate jail.
+
+Freenas: 
+Save the script and make it executable (chmod +x filename.extension). Be sure to output to the same location you used here: /[your_file_log_file_path]/[log_file_name].log
