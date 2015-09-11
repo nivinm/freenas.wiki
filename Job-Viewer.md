@@ -2,18 +2,25 @@ I have about 15 cron jobs running doing various tasks. Most are set to only emai
 
 ###Install Apache
 pkg install apache24
+
 echo 'apache24_enable="YES"' >>/etc/rc.conf
+
 service apache24 start
 
 ###Install MySQL
 pkg install mysql56-server
+
 echo 'mysql_enable="YES"' >>/etc/rc.conf
+
 service mysql-server start
+
 mysql_secure_installation
 
 ###Install PHP
 pkg install mod_php56 php56-mysql php56-mysqli
+
 cp /usr/local/etc/php.ini-production /usr/local/etc/php.ini
+
 rehash
 
 ###Download DataTables
