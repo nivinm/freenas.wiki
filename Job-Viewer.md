@@ -1,4 +1,4 @@
-I have about 15 cron jobs running doing various tasks. Most are set to only email if there is a failure. In order to quickly find out if a job succeeded I wanted to create a web page that would pull from a mysql table. There are a few things to do in order to setup. 
+I have about 15 cron jobs running doing various tasks. Most are set to only email if there is a failure. In order to quickly find out if a job succeeded I wanted to create a web page that would pull from a mysql table. There are a few things to do in order to setup your jail, I will be using the same clamav_1 jail that I created before. 
 
 ###Install Apache
 pkg install apache24
