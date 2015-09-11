@@ -1,1 +1,1 @@
-https://github.com/nivinm/freenas/wiki/Rsync-Files-Remotely
+Documentation for the various scripts can be found here. 
