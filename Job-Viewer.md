@@ -25,3 +25,7 @@ rehash
 
 ###Download DataTables
 wget http://datatables.net/releases/DataTables-1.10.9.zip
+
+mkdir /usr/local/www/apache24/data/includes
+
+unzip DataTables-1.10.9.zip -d /usr/local/www/apache24/data/includes
